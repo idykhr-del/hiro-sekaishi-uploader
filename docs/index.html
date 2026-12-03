@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yukihiro Personal Automation</title>
+<style>
+  body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;max-width:720px;margin:48px auto;padding:0 20px;line-height:1.8;color:#1f2328}
+  h1{font-size:1.6rem;margin-bottom:.2rem}
+  h2{font-size:1.15rem;margin-top:2.2rem;border-bottom:1px solid #d0d7de;padding-bottom:.3rem}
+  .sub{color:#57606a;margin-top:0}
+  a{color:#0969da}
+  footer{margin-top:3rem;font-size:.9rem;color:#57606a}
+</style>
+</head>
+<body>
+<h1>Yukihiro Personal Automation</h1>
+<p class="sub">A personal upload tool for the channel 「ヒロ先生の世界史教室」 (@otona_sekaishi)</p>
+
+<h2>What it does / このツールについて</h2>
+<p>This is a private, single-user command-line tool. Its only job is to upload videos that I made myself to my own channel, <a href="https://www.youtube.com/@otona_sekaishi">ヒロ先生の世界史教室</a>, together with the title, description, tags, thumbnail and publish schedule.</p>
+<p>自分で制作した世界史の解説動画を、自分のチャンネル「ヒロ先生の世界史教室」へアップロードするための、本人専用のコマンドラインツールです。タイトル・説明文・タグ・サムネイル・予約公開日時もあわせて設定します。</p>
+
+<h2>How it uses YouTube API Services</h2>
+<ul>
+  <li>Endpoints used: <code>videos.insert</code> and <code>thumbnails.set</code> only.</li>
+  <li>OAuth scope requested: <code>https://www.googleapis.com/auth/youtube.upload</code> only.</li>
+  <li>The only user is the channel owner. The tool is not offered to other people.</li>
+  <li>It does not read, store, analyze or share any YouTube data or any data about other users.</li>
+</ul>
+
+<h2>Flow</h2>
+<ol>
+  <li>The owner runs the tool on their own computer.</li>
+  <li>On first run, Google sign-in opens in the browser and the owner grants upload permission.</li>
+  <li>The tool uploads the video file and sets its metadata and thumbnail.</li>
+  <li>The OAuth token is kept only on the owner's computer. Access can be revoked at any time from <a href="https://myaccount.google.com/permissions">Google Account permissions</a>.</li>
+</ol>
+
+<h2>Links</h2>
+<ul>
+  <li><a href="privacy.html">Privacy Policy / プライバシーポリシー</a></li>
+  <li><a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a></li>
+  <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+</ul>
+
+<footer>Contact: idykhr@gmail.com</footer>
+</body>
+</html>
